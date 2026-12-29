@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slatecommandertrim.github.io/league-of-legends-vanguard-fix-cpu-priority-t/sitemap.xml
